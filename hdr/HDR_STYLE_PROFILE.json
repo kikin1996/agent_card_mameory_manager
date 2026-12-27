@@ -1,0 +1,175 @@
+{
+ "nazev": "HDR_STYLE_PROFILE",
+ "zdroj": "22 páru RAW + hotová fotka dodavatele, listopad 2026",
+ "soubory": [
+  "style.pt (tónová křivka)",
+  "style_color.json (odstíny a sytost)",
+  "color_v1.json (barvy foťáku)"
+ ],
+ "pravidla": [
+  "jen jas a barva, žádné generování ani mazání obsahu",
+  "oblohu lze vyměnit (povoleno uživatelem), výrazně modrá, stejná v celé zakázce"
+ ],
+ "rozsahy": {
+  "interier": {
+   "bila_C": [
+    0.02,
+    5.49
+   ],
+   "bila_L": [
+    74,
+    83
+   ],
+   "bila_a": [
+    0.0,
+    2.14
+   ],
+   "detail": [
+    2.07,
+    5.1
+   ],
+   "hrany_obracene": [
+    0.0,
+    0.78
+   ],
+   "hrany_ztracene": [
+    0.0,
+    0.7
+   ],
+   "median": [
+    55,
+    81
+   ],
+   "p10": [
+    12.92,
+    47.11
+   ],
+   "p2": [
+    2.52,
+    18.62
+   ],
+   "p90": [
+    78,
+    89
+   ],
+   "p99": [
+    84,
+    96
+   ],
+   "prepal": [
+    0.0,
+    0.31
+   ],
+   "sytost": [
+    2,
+    22
+   ],
+   "sytost99": [
+    8,
+    66
+   ],
+   "win_L": [
+    37.68,
+    89.37
+   ],
+   "win_barva": [
+    0,
+    40
+   ],
+   "win_kontrast": [
+    30.37,
+    65.34
+   ],
+   "win_prepal": [
+    0.0,
+    1.83
+   ]
+  },
+  "exterier": {
+   "bila_C": [
+    2.81,
+    9.85
+   ],
+   "bila_L": [
+    60,
+    90
+   ],
+   "bila_a": [
+    0.08,
+    1.36
+   ],
+   "detail": [
+    4.95,
+    8.5
+   ],
+   "hrany_obracene": [
+    0.0,
+    0.03
+   ],
+   "hrany_ztracene": [
+    0.02,
+    0.03
+   ],
+   "median": [
+    40,
+    74
+   ],
+   "p10": [
+    12.08,
+    28.38
+   ],
+   "p2": [
+    3.78,
+    13.92
+   ],
+   "p90": [
+    77,
+    92
+   ],
+   "p99": [
+    83,
+    96
+   ],
+   "prepal": [
+    0.0,
+    0.0
+   ],
+   "sky_L": [
+    58,
+    90
+   ],
+   "sky_kontrast": [
+    13.22,
+    16.07
+   ],
+   "sky_prepal": [
+    0,
+    3
+   ],
+   "sytost": [
+    10.18,
+    29.65
+   ],
+   "sytost99": [
+    20,
+    70
+   ],
+   "win_L": [
+    51.57,
+    51.57
+   ],
+   "win_barva": [
+    5.36,
+    5.36
+   ],
+   "win_kontrast": [
+    45.33,
+    45.33
+   ],
+   "win_prepal": [
+    0.1,
+    0.1
+   ]
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "byt1-14": {
+  "stav": "ne",
+  "pozn": "rukáv v záběru"
+ },
+ "byt1-25": {
+  "stav": "ne",
+  "pozn": "obličej v záběru"
+ },
+ "byt2-08": {
+  "stav": "ne",
+  "pozn": "rozmazané"
+ },
+ "byt2-13": {
+  "stav": "ne",
+  "pozn": "člověk v záběru"
+ },
+ "byt2-29": {
+  "stav": "ne",
+  "pozn": "černý předmět v záběru"
+ },
+ "byt1-02": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-01"
+ },
+ "byt1-04": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-05"
+ },
+ "byt1-06": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-07"
+ },
+ "byt1-15": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-16"
+ },
+ "byt1-18": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-17"
+ },
+ "byt1-23": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-22"
+ },
+ "byt1-28": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-27"
+ },
+ "byt1-29": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-30"
+ },
+ "byt1-35": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-34"
+ },
+ "byt2-03": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-04"
+ },
+ "byt2-07": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-06"
+ },
+ "byt2-10": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-09"
+ },
+ "byt2-11": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-09"
+ },
+ "byt2-12": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-09"
+ },
+ "byt2-20": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-19"
+ },
+ "byt2-22": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-23"
+ },
+ "byt2-24": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-25"
+ },
+ "byt2-31": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-30"
+ },
+ "byt2-32": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-30"
+ },
+ "byt2-39": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-38"
+ },
+ "byt2-41": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt2-42"
+ },
+ "byt3-06": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt3-07"
+ },
+ "byt3-14": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt3-13"
+ },
+ "byt3-17": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt3-18"
+ },
+ "dum-04": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako dum-03"
+ },
+ "garaz-01": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako garaz-02"
+ },
+ "garaz-03": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako garaz-02"
+ },
+ "garaz-06": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako garaz-08"
+ },
+ "garaz-10": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako garaz-09"
+ },
+ "garaz-12": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako garaz-11"
+ },
+ "byt1-dron-02": {
+  "stav": "ne",
+  "pozn": "skoro stejné jako byt1-dron-01"
+ },
+ "byt1-01": {
+  "stav": "",
+  "u": {
+   "stiny": -16
+  },
+  "pozn": ""
+ },
+ "byt1-12": {
+  "stav": "",
+  "u": {
+   "jas": -11,
+   "svetla": 0,
+   "stiny": 5,
+   "odstin": 0,
+   "sytost": 38,
+   "kontrast": 20
+  },
+  "pozn": ""
+ }
+}

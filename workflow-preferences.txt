@@ -1,0 +1,20 @@
+Pravidla uživatele pro import zakázek (2026-11-20)
+
+NEJNOVĚJŠÍ UPŘESNĚNÍ: Fotky nahrávat PŘÍMO z SD karty do Google Disku.
+Zakázána je jakákoli pracovní kopie fotek na interní disk, včetně dočasných
+souborů a synchronizační mezipaměti Google Drive. Pro fotky nepoužívat
+Drive for desktop ani kopírování do Library/CloudStorage. Použít přímý
+upload z karty přes web nebo API bez stagingu na interním disku.
+Dosavadní lokální UI přímý upload neumí; zápis fotek v něm je zablokovaný.
+Toto pravidlo nahrazuje dřívější souhlas s použitím aplikace Google Drive pro fotky.
+
+Uživatel je realitní fotograf. UI přijímá název nemovitosti, datum zakázky a karty.
+Běžné karty mohou obsahovat fotografie nebo videa. Dronová karta obsahuje obojí.
+Měsíc se určuje z data zakázky; v měsíci vznikne projekt pojmenovaný podle nemovitosti.
+Fotografie pouze na Google Disk: měsíc / nemovitost / fotky / fotky z dronu.
+Videa lokálně: /Users/kristiankaras/Documents/2026 / měsíc / nemovitost / videa / videa z dronu.
+Google Drive URL: https://drive.google.com/drive/folders/13fOUZ1uTE-1JSNfAXEADifpnsjFVMuH7
+Webová cesta ověřena: Můj disk / Tours-3d / Fotky a videa / 2026.
+Uživatel výslovně požádal o instalaci aplikace Google Drive pro počítač; instalace a přihlášení byly ověřeny.
+Originály na kartách zachovat. Uživatel nepožádal o mazání nebo formátování.
+Kopírování do synchronizované složky není důkazem dokončeného cloudového uploadu.

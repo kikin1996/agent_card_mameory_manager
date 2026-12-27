@@ -1,0 +1,44 @@
+<!doctype html><html lang="cs"><meta charset="utf-8"><title>Ladění fotek – Bendl</title><style>
+*{box-sizing:border-box}body{margin:0;background:#171717;color:#eee;font:14px system-ui;height:100vh;display:grid;grid-template:1fr 92px/1fr 310px}
+#v{position:relative;min-width:0;min-height:0;overflow:hidden;background:#101010}canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+aside{grid-row:1/3;grid-column:2;background:#222;padding:14px;overflow:auto}button,select{font:inherit;background:#383838;color:#eee;border:0;border-radius:7px;padding:8px 11px;cursor:pointer}button:hover{background:#484848}button.hl{background:#2f7d4f}button:disabled{opacity:.5}
+.r{margin:9px 0}.r label{display:flex;justify-content:space-between}.r input{width:100%;accent-color:#5aa9e6}.b{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.b button{flex:1 1 45%}.z{background:#5aa9e6!important;color:#000}
+#n{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;min-width:0;padding:8px;background:#1c1c1c}#n div{position:relative;flex:none}#n img{height:70px;border-radius:5px;border:3px solid transparent;cursor:pointer;display:block}#n .a img{border-color:#fff}#n .m::after{content:'●';position:absolute;right:8px;top:4px;color:#ffb74d}#n .u::after{content:'✓';position:absolute;right:8px;top:4px;color:#6fdc8c;font-weight:700}
+#t{position:absolute;left:10px;top:10px;background:#000a;padding:5px 10px;border-radius:6px;pointer-events:none}#s{min-height:20px;color:#9fd8ae}h4{margin:14px 0 4px;color:#aaa;font-weight:600}</style>
+<div id="v"><canvas id="c"></canvas><div id="t"></div></div><aside><div class="b" id="zk"></div><div id="sl"></div>
+<div class="b"><button id="pu">Podrž: před úpravou</button><button id="nul">Vynulovat fotku</button></div><h4>Stejné nastavení</h4><div class="b"><button id="kz">Na podobné (interiér / venek)</button></div>
+<h4>Uložit</h4><div class="b"><button class="hl" id="ul">Uložit fotku</button><button class="hl" id="uv">Uložit všechny změněné</button></div><div id="s"></div></aside><div id="n"></div>
+<script>
+const $=i=>document.getElementById(i),P=[['ev','Expozice',-1.5,1.5],['kontrast','Kontrast',-1,1],['svetla','Světla',-1,1],['stiny','Stíny',-1,1],['bila','Bílá',-1,1],['cerna','Černá',-1,1],['teplota','Teplota (modrá ↔ žlutá)',-1,1],['odstin','Odstín (zelená ↔ fialová)',-1,1],['sytost','Sytost',-1,1],['zivost','Živost',-1,1],['ostrost','Ostrost',0,1.5]];
+let I=[],k=0,st={},img=null,pred=false,gl,pr,busy=false,ti,tok=0;
+const cv=$('c');gl=cv.getContext('webgl',{preserveDrawingBuffer:true});
+const VS='attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}';
+const FS=`precision highp float;varying vec2 u;uniform sampler2D x;uniform vec2 d;uniform float ev,kontrast,svetla,stiny,bila,cerna,teplota,odstin,sytost,zivost,ostrost;const vec3 W=vec3(.2126,.7152,.0722);
+vec3 f(vec2 q){vec3 l=pow(texture2D(x,q).rgb,vec3(2.2))*vec3(exp(.25*teplota),exp(-.18*odstin),exp(-.25*teplota))*exp2(ev);
+if(ev>0.){vec3 s=mix(.7+.3*(1.-exp(-(l-.7)/.3)),l,step(l,vec3(.7)));l=mix(l,s,min(1.,ev*2.));}
+vec3 c=pow(max(l,0.),vec3(1./2.2));float L=max(dot(c,W),1e-4),m=min(L,1.);
+float n=1.-m;float T=m+stiny*1.3*m*n*n*n+svetla*1.3*m*m*m*n+bila*.15*m*m*m*m+cerna*.15*n*n*n*n*n*n*min(1.,m*8.)+kontrast*1.6*(m-.5)*m*n;
+c*=max(T,0.)/m;if(ev>0.&&L>1.)c=c/L*m;float Y=dot(c,W);float ch=max(c.r,max(c.g,c.b))-min(c.r,min(c.g,c.b));
+return clamp(Y+(c-Y)*(1.+sytost+zivost*(1.-clamp(ch*2.,0.,1.))),0.,1.);}
+void main(){vec3 c=f(u);if(ostrost>0.){vec3 b=vec3(0.);float w=0.;for(int i=-2;i<=2;i++)for(int j=-2;j<=2;j++){float g=exp(-float(i*i+j*j)/2.);b+=f(u+vec2(float(i),float(j))*d)*g;w+=g;}c=clamp(c+(c-b/w)*ostrost,0.,1.);}gl_FragColor=vec4(c,1.);}`;
+function sh(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o}
+pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.linkProgram(pr);gl.useProgram(pr);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+const S=i=>st[i]||(st[i]={p:{},zaklad:(I.find(f=>f.id==i).zaklady.includes('moje')?'moje':'lightroom'),ul:''}),sig=i=>JSON.stringify([S(i).zaklad,P.map(q=>S(i).p[q[0]]||0)]),vych=i=>JSON.stringify(['moje',P.map(()=>0)]),zm=i=>sig(i)!=(S(i).ul||vych(i));
+function kr(){if(!img)return;const p=pred?{}:S(I[k].id).p;for(const q of P)gl.uniform1f(gl.getUniformLocation(pr,q[0]),p[q[0]]||0);gl.uniform2f(gl.getUniformLocation(pr,'d'),1/cv.width,1/cv.height);gl.viewport(0,0,cv.width,cv.height);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+function vel(){if(!img)return;const r=$('v').getBoundingClientRect(),z=Math.min(r.width/cv.width,r.height/cv.height);cv.style.width=cv.width*z+'px';cv.style.height=cv.height*z+'px'}onresize=vel;
+function nahraj(){const f=I[k],t=++tok,m=new Image;m.onload=()=>{if(t!=tok)return;img=m;cv.width=m.naturalWidth;cv.height=m.naturalHeight;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);vel();kr()};m.src='n/'+S(f.id).zaklad+'-'+f.id+'.jpg'}
+function zn(){[...$('n').children].forEach((e,j)=>{const i=I[j].id;e.className=(j==k?'a ':'')+(zm(i)?'m':S(i).ul?'u':'')});const n=I.filter(f=>zm(f.id)).length;$('uv').textContent='Uložit všechny změněné ('+n+')';$('uv').disabled=busy||!n;$('ul').disabled=busy}
+function pan(){const f=I[k],s=S(f.id);$('t').textContent=(k+1)+' / '+I.length+'  '+f.rel.split('/').pop()+'  ·  '+f.job;$('zk').innerHTML='';if(f.zaklady.length>1)for(const z of f.zaklady){const b=document.createElement('button');b.textContent=z=='moje'?'Moje úprava':'Lightroom';if(s.zaklad==z)b.className='z';b.onclick=()=>{s.zaklad=z;pan();nahraj();ulo()};$('zk').append(b)}
+for(const q of P){const v=s.p[q[0]]||0;$('i_'+q[0]).value=v;$('o_'+q[0]).textContent=Math.round(v*100)}zn()}
+function ulo(){zn();clearTimeout(ti);ti=setTimeout(()=>post('/nastaveni',st).catch(()=>$('s').textContent='Nastavení se nepodařilo zapsat.'),400)}
+async function post(u,d){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0}
+function jdi(j){k=(j+I.length)%I.length;pan();nahraj();$('n').children[k].scrollIntoView({inline:'center',block:'nearest'})}
+async function uloz(l){if(busy)return;busy=true;zn();let n=0,ch=0;for(const i of l){$('s').textContent='Ukládám '+(n+ch+1)+' z '+l.length+'…';const g=sig(i);try{await post('/uloz',{id:i,zaklad:S(i).zaklad,p:S(i).p});S(i).ul=g;n++}catch(e){ch++}zn()}busy=false;$('s').textContent='Uloženo '+n+(ch?', nepovedlo se '+ch:'')+'.';ulo()}
+for(const q of P){const d=document.createElement('div');d.className='r';d.innerHTML=`<label>${q[1]}<b id="o_${q[0]}">0</b></label><input type="range" id="i_${q[0]}" min="${q[2]}" max="${q[3]}" step="0.01">`;$('sl').append(d);const e=$('i_'+q[0]);e.oninput=()=>{const s=S(I[k].id);s.p[q[0]]=+e.value;$('o_'+q[0]).textContent=Math.round(e.value*100);kr();ulo()};e.ondblclick=()=>{e.value=0;e.oninput()}}
+$('pu').onpointerdown=()=>{pred=true;kr()};addEventListener('pointerup',()=>{if(pred){pred=false;kr()}});$('nul').onclick=()=>{S(I[k].id).p={};pan();kr();ulo()};
+const typ=f=>f.job+(f.id.includes('dron')?'d':/655|66/.test(f.id)?'e':'i');$('kz').onclick=()=>{const a=I[k],p=S(a.id).p;let n=0;for(const f of I)if(f!=a&&typ(f)==typ(a)){S(f.id).p={...p};n++}$('s').textContent='Zkopírováno na '+n+' fotek (zatím neuloženo).';ulo()};
+$('ul').onclick=()=>uloz([I[k].id]);$('uv').onclick=()=>uloz(I.filter(f=>zm(f.id)).map(f=>f.id));onkeydown=e=>{if(e.target.type=='range')return;if(e.key=='ArrowLeft')jdi(k-1);if(e.key=='ArrowRight')jdi(k+1)};
+(async()=>{I=await(await fetch('fotky.json')).json();try{const r=await fetch('nastaveni.json');if(r.ok)st=await r.json()}catch(e){}I.forEach((f,j)=>{const d=document.createElement('div'),m=new Image;m.loading='lazy';m.src='n/moje-'+f.id+'.jpg';m.onclick=()=>jdi(j);d.append(m);$('n').append(d)});jdi(0)})()
+</script></html>

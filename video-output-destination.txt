@@ -1,0 +1,6 @@
+Cílová složka pro ukládání videí
+
+Lokální cesta: /Users/kristiankaras/Documents/2026
+
+Uživatel dne 2026-11-20 určil tuto složku jako místo pro budoucí ukládání videí.
+Existence složky ani oprávnění zápisu zatím nebyly ověřeny.

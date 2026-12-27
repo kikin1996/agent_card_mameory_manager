@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Srovnání: moje vs. externí firma – Byt 1 Brno</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 -apple-system,system-ui,sans-serif;background:#141414;color:#ddd;display:flex;height:100vh;overflow:hidden}
+#seznam{width:250px;overflow:auto;border-right:1px solid #333;flex:none}
+.pol{display:flex;gap:8px;padding:6px 8px;cursor:pointer;border-bottom:1px solid #222;align-items:center}.pol:hover{background:#222}.pol.akt{background:#2b3a4f}
+.pol img{width:84px;height:56px;object-fit:cover;flex:none}.pol b{display:block;font-size:13px}.pol small{color:#999;font-size:11px}
+#hl{flex:1;display:flex;flex-direction:column;min-width:0}
+#lista{display:flex;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid #333;flex-wrap:wrap}
+button{background:#2a2a2a;color:#ddd;border:1px solid #444;border-radius:5px;padding:5px 10px;cursor:pointer;font:inherit}button.on{background:#3d6fb4;border-color:#3d6fb4;color:#fff}
+#plocha{flex:1;position:relative;overflow:hidden;background:#000;cursor:grab}
+.vrst{position:absolute;inset:0;overflow:hidden}.vrst img{position:absolute;transform-origin:0 0;user-select:none;-webkit-user-drag:none}
+#delic{position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;box-shadow:0 0 4px #000}
+.stitek{position:absolute;top:8px;padding:3px 8px;background:rgba(0,0,0,.7);border-radius:4px;font-size:12px;pointer-events:none}
+#dvoj{position:absolute;inset:0;display:none}#dvoj .pul{position:absolute;top:0;bottom:0;width:50%;overflow:hidden}#dvoj .pul:last-child{left:50%;border-left:2px solid #333}
+#dole{display:flex;gap:16px;padding:8px 12px;border-top:1px solid #333;font-size:13px;flex-wrap:wrap}
+table{border-collapse:collapse}td,th{padding:1px 8px;text-align:right}th{color:#999;font-weight:normal}td:first-child,th:first-child{text-align:left;color:#aaa}
+.lepsi{color:#7fd17f}.hor{color:#e7a35b}#rozdil{max-width:420px}#rozdil li{margin:1px 0}
+#kr{position:absolute;inset:0;pointer-events:none}#kr.on{pointer-events:auto;cursor:crosshair}.bar{width:20px;height:20px;border-radius:50%;border:2px solid #555;cursor:pointer;padding:0}.bar.on{border-color:#fff}#pozn{width:100%;min-height:44px;background:#1e1e1e;color:#eee;border:1px solid #444;border-radius:5px;padding:6px;font:inherit}#ulozeno{color:#7fd17f;font-size:12px}.ma{color:#e7a35b}
+#souhrn{padding:10px;border-bottom:1px solid #333;font-size:12px;color:#bbb}#souhrn b{color:#fff}
+</style></head><body>
+<div id="seznam"><div id="souhrn"></div></div>
+<div id="hl">
+ <div id="lista">
+  <button data-r="posuv" class="on">Posuvník</button><button data-r="vedle">Vedle sebe</button><button data-r="blik">Přepínat (mezerník)</button>
+  <span style="width:14px"></span><button id="fit">Celé</button><button id="z100">100 %</button>
+  <span style="width:14px"></span><button id="kresli" title="K">✏️ Kreslit (K)</button>
+  <button class="bar on" data-c="#ff2d2d" style="background:#ff2d2d"></button><button class="bar" data-c="#ffd400" style="background:#ffd400"></button><button class="bar" data-c="#2dff6a" style="background:#2dff6a"></button><button class="bar" data-c="#2d9bff" style="background:#2d9bff"></button>
+  <select id="tl"><option value="4">tenká</option><option value="9" selected>střední</option><option value="20">tlustá</option></select>
+  <button id="zpet" title="Cmd+Z">↶ Zpět</button><button id="smaz">Smazat kresbu</button>
+  <span id="info" style="margin-left:auto;color:#999;font-size:12px"></span>
+ </div>
+ <div id="plocha">
+  <div class="vrst" id="vF"><img id="iF"></div><div class="vrst" id="vM"><img id="iM"></div><div id="delic"></div>
+  <div class="stitek" id="sL" style="left:8px">Externí firma</div><div class="stitek" id="sR" style="right:8px">Moje</div>
+  <canvas id="kr"></canvas><div id="dvoj"><div class="pul"><img id="dF" style="position:absolute;transform-origin:0 0"></div><div class="pul"><img id="dM" style="position:absolute;transform-origin:0 0"></div></div>
+ </div>
+ <div id="dole"><table id="tab"></table><ul id="rozdil"></ul><div style="flex:1;min-width:260px"><textarea id="pozn" placeholder="Poznámka k fotce (co se ti nelíbí, co chceš jinak)…"></textarea><span id="ulozeno"></span></div></div>
+</div>
+<script>
+let D=[],k=0,rez="posuv",x=.5,z=1,ox=0,oy=0,blik=false,W=2400,Hh=1600;
+const $=i=>document.getElementById(i),P=$("plocha");
+const N={median:"střední jas",p10:"stíny (p10)",p90:"světlé (p90)",p99:"nejsvětlejší (p99)",bila_L:"bílé stěny L",bila_b:"bílá teplota b",sytost:"sytost průměr",sytost95:"sytost barev",nebe_b:"obloha modř b",prepal:"přepal %"};
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;sez();souhrn();ukaz(0)});
+function sez(){D.forEach((p,i)=>{const e=document.createElement("div");e.className="pol";e.innerHTML=`<img src="${p.id}-v.jpg" loading="lazy"><div><b>${p.id}</b><small>${p.soubor.split("/").pop()}<br>${p.rozdil[0]}</small></div>`;e.onclick=()=>ukaz(i);$("seznam").appendChild(e)})}
+function souhrn(){const a=(f,k)=>{const v=D.map(p=>p[f][k]).filter(v=>v!=null);return v.reduce((s,x)=>s+x,0)/v.length};
+ const r=a("moje","sytost")/a("firma","sytost");
+ $("souhrn").innerHTML=`<b>${D.length} párů</b> · průměr moje / firma<br>střední jas ${a("moje","median").toFixed(0)} / ${a("firma","median").toFixed(0)}<br>stíny ${a("moje","p10").toFixed(0)} / ${a("firma","p10").toFixed(0)}<br>bílá teplota ${a("moje","bila_b").toFixed(1)} / ${a("firma","bila_b").toFixed(1)}<br>sytost: moje ${Math.round((r-1)*100)} %`}
+let PZ={},kr=false,barva="#ff2d2d",tah=null,tm=null;fetch("poznamky.json").then(r=>r.json()).then(p=>{PZ=p;znac();if(D.length)ukaz(k)});
+function znac(){document.querySelectorAll(".pol").forEach((e,j)=>{const p=D[j]&&PZ[D[j].id];e.querySelector("b").classList.toggle("ma",!!(p&&(p.tahy.length||p.pozn)));e.querySelector("b").textContent=D[j].id+(p&&(p.tahy.length||p.pozn)?" ✏️":"")})}
+function cur(){return PZ[D[k].id]||(PZ[D[k].id]={tahy:[],pozn:""})}
+function kresli(){const c=$("kr"),r=P.getBoundingClientRect();if(c.width!=r.width*devicePixelRatio){c.width=r.width*devicePixelRatio;c.height=r.height*devicePixelRatio;c.style.width=r.width+"px";c.style.height=r.height+"px"}
+ const g=c.getContext("2d");g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,c.width,c.height);if(!D.length)return;const T=cur().tahy.concat(tah?[tah]:[]);
+ for(const off of (rez=="vedle"?[0,r.width/2]:[0])){g.setTransform(devicePixelRatio*z,0,0,devicePixelRatio*z,devicePixelRatio*(ox+off),devicePixelRatio*oy);
+  if(rez=="vedle"){g.save();g.setTransform(1,0,0,1,0,0);g.beginPath();g.rect(devicePixelRatio*off,0,c.width/2,c.height);g.restore();g.save();g.clip()}
+  for(const t of T){g.strokeStyle=t.c;g.lineWidth=t.w/z;g.lineCap=g.lineJoin="round";g.beginPath();t.b.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));if(t.b.length==1)g.lineTo(t.b[0][0]+.1,t.b[0][1]);g.stroke()}
+  if(rez=="vedle")g.restore()}}
+function bod(e){const r=P.getBoundingClientRect();let mx=e.clientX-r.left;if(rez=="vedle")mx%=r.width/2;return [Math.round((mx-ox)/z),Math.round((e.clientY-r.top-oy)/z)]}
+function uloz(){clearTimeout(tm);$("ulozeno").textContent="ukládám…";tm=setTimeout(async()=>{const id=D[k].id,p=cur();let png="";
+ if(p.tahy.length){const im=$("iM"),c=document.createElement("canvas");c.width=im.naturalWidth;c.height=im.naturalHeight;const g=c.getContext("2d");g.drawImage(im,0,0);for(const t of p.tahy){g.strokeStyle=t.c;g.lineWidth=t.w*2;g.lineCap=g.lineJoin="round";g.beginPath();t.b.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.stroke()}png=c.toDataURL("image/jpeg",.85)}
+ await fetch("/api/uloz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,tahy:p.tahy,pozn:p.pozn,png})});$("ulozeno").textContent="uloženo ✓";znac()},400)}
+function setKr(v){kr=v;$("kresli").classList.toggle("on",kr);$("kr").classList.toggle("on",kr);if(kr&&rez=="blik"){rez="posuv";document.querySelectorAll("[data-r]").forEach(c=>c.classList.toggle("on",c.dataset.r=="posuv"));draw()}}
+$("kresli").onclick=()=>setKr(!kr);document.querySelectorAll(".bar").forEach(b=>b.onclick=()=>{barva=b.dataset.c;document.querySelectorAll(".bar").forEach(c=>c.classList.toggle("on",c==b));setKr(true)});
+$("kr").onmousedown=e=>{if(e.button)return;e.stopPropagation();tah={c:barva,w:+$("tl").value,b:[bod(e)]};kresli()};
+$("kr").onmousemove=e=>{if(tah){tah.b.push(bod(e));kresli()}else if(rez=="posuv"){const r=P.getBoundingClientRect();x=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));draw()}};
+window.addEventListener("mouseup",()=>{if(tah){cur().tahy.push(tah);tah=null;kresli();uloz()}});
+$("kr").onwheel=e=>P.onwheel(e);
+$("zpet").onclick=()=>{cur().tahy.pop();kresli();uloz()};$("smaz").onclick=()=>{if(cur().tahy.length&&confirm("Smazat celou kresbu u této fotky?")){cur().tahy=[];kresli();uloz()}};
+$("pozn").oninput=()=>{cur().pozn=$("pozn").value;uloz()};
+function ukaz(i){k=i;$("pozn").value=(PZ[D[i].id]||{}).pozn||"";$("ulozeno").textContent="";const p=D[i];[...document.querySelectorAll(".pol")].forEach((e,j)=>e.classList.toggle("akt",j==i));
+ for(const [a,b] of [["iF","v"],["dF","v"],["iM","m"],["dM","m"]])$(a).src=`${p.id}-${b}.jpg`;
+ $("iF").onload=()=>{W=$("iF").naturalWidth;Hh=$("iF").naturalHeight;fit()};
+ $("info").textContent=`${p.id} · ${p.soubor}`+(p.zarovnano?" · moje zarovnaná na jejich výřez":" · nezarovnáno");
+ const ks=Object.keys(N).filter(k=>p.moje[k]!=null&&p.firma[k]!=null);
+ $("tab").innerHTML="<tr><th></th><th>firma</th><th>moje</th><th>rozdíl</th></tr>"+ks.map(k=>{const d=p.moje[k]-p.firma[k];return `<tr><td>${N[k]}</td><td>${p.firma[k]}</td><td>${p.moje[k]}</td><td class="${Math.abs(d)>3?"hor":""}">${d>0?"+":""}${d.toFixed(1)}</td></tr>`}).join("");
+ $("rozdil").innerHTML="<li style='color:#999;list-style:none;margin-left:-20px'>Moje oproti firmě:</li>"+p.rozdil.map(t=>`<li>${t}</li>`).join("")}
+function fit(){const r=P.getBoundingClientRect(),s=rez=="vedle"?.5:1;z=Math.min(r.width*s/W,r.height/Hh);ox=(r.width*s-W*z)/2;oy=(r.height-Hh*z)/2;draw()}
+function draw(){const r=P.getBoundingClientRect(),t=`translate(${ox}px,${oy}px) scale(${z})`;["iF","iM","dF","dM"].forEach(i=>$(i).style.transform=t);setTimeout(kresli);
+ const v=rez!="vedle";$("vF").style.display=$("vM").style.display=v?"":"none";$("dvoj").style.display=v?"none":"block";
+ if(rez=="posuv"){$("vM").style.clipPath=`inset(0 0 0 ${x*100}%)`;$("delic").style.display="";$("delic").style.left=x*r.width+"px";$("sL").textContent="Externí firma";$("sR").style.display=""}
+ else if(rez=="blik"){$("vM").style.clipPath=blik?"inset(0 0 0 0)":"inset(0 0 0 100%)";$("delic").style.display="none";$("sL").textContent=blik?"Moje":"Externí firma";$("sR").style.display="none"}
+ else{$("delic").style.display="none";$("sL").textContent="Externí firma";$("sR").style.display=""}}
+document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{rez=b.dataset.r;document.querySelectorAll("[data-r]").forEach(c=>c.classList.toggle("on",c==b));fit()});
+$("fit").onclick=fit;$("z100").onclick=()=>{const r=P.getBoundingClientRect(),c=rez=="vedle"?r.width/4:r.width/2;ox=c-(c-ox)/z;oy=r.height/2-(r.height/2-oy)/z;z=1;draw()};
+let drag=null;P.onmousedown=e=>{drag={x:e.clientX,y:e.clientY,ox,oy,m:e.shiftKey||rez!="posuv"?"pan":"?"};P.style.cursor="grabbing"};
+window.onmouseup=()=>{drag=null;P.style.cursor="grab"};
+P.onmousemove=e=>{const r=P.getBoundingClientRect();if(!drag){if(rez=="posuv"&&!e.buttons){}return}
+ if(drag.m=="?")drag.m=Math.abs(e.clientX-drag.x)>3||Math.abs(e.clientY-drag.y)>3?(e.altKey?"pan":"pan"):"?";
+ ox=drag.ox+e.clientX-drag.x;oy=drag.oy+e.clientY-drag.y;draw()};
+P.addEventListener("mousemove",e=>{if(rez=="posuv"&&!drag){const r=P.getBoundingClientRect();x=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));draw()}});
+P.onwheel=e=>{e.preventDefault();const r=P.getBoundingClientRect(),h=rez=="vedle"?r.width/2:r.width;let mx=(e.clientX-r.left)%h,my=e.clientY-r.top,f=Math.exp(-e.deltaY*.0015),nz=Math.min(4,Math.max(.05,z*f));ox=mx-(mx-ox)*nz/z;oy=my-(my-oy)*nz/z;z=nz;draw()};
+window.onkeydown=e=>{if(e.target.tagName=="TEXTAREA")return;if(e.key=="k"||e.key=="K"){setKr(!kr);return}if((e.metaKey||e.ctrlKey)&&e.key=="z"){e.preventDefault();$("zpet").onclick();return}if(e.code=="Space"){e.preventDefault();blik=!blik;if(rez!="blik"){rez="blik";document.querySelectorAll("[data-r]").forEach(c=>c.classList.toggle("on",c.dataset.r=="blik"))}draw()}
+ if(e.key=="ArrowDown"||e.key=="ArrowRight")ukaz(Math.min(D.length-1,k+1));if(e.key=="ArrowUp"||e.key=="ArrowLeft")ukaz(Math.max(0,k-1))};
+window.onresize=fit;
+</script></body></html>

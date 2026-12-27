@@ -1,0 +1,3 @@
+- [Pravidla HDR úprav](hdr-pravidla.md) — own HDR editing, sky replacement allowed, watch white balance and reflections
+- [Složky na Drive](drive-slozky.md) — raw vs. finished jobs; finished = `Fotky` + `Fotky zmenšené`, client name in the folder name
+- [UI na porovnání a úpravu](ui-porovnani-a-uprava.md) — saved comparison UI and Fotober editor, reuse for next jobs

@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "er-dron-0800",
+  "files": [
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123146_0800_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123147_0801_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123147_0802_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123147_0803_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123147_0804_D.DNG"
+  ],
+  "exp": [
+   0.016868512110726645,
+   0.01182237600922722,
+   0.03373702422145329,
+   0.007881584006151481,
+   0.04498269896193772
+  ],
+  "bias": [
+   "13/10",
+   "7/10",
+   "2",
+   "0",
+   "27/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "er-dron-0806",
+  "files": [
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123230_0806_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123230_0807_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123230_0808_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123230_0809_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123230_0810_D.DNG"
+  ],
+  "exp": [
+   0.029988465974625143,
+   0.017993079584775088,
+   0.04844290657439447,
+   0.01124567474048443,
+   0.0784313725490196
+  ],
+  "bias": [
+   "13/10",
+   "7/10",
+   "2",
+   "0",
+   "27/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "er-dron-0812",
+  "files": [
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123334_0812_D.DNG"
+  ],
+  "exp": [
+   0.015224913494809691
+  ],
+  "bias": [
+   "7/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "er-dron-0813",
+  "files": [
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123338_0813_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123338_0814_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123338_0815_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123338_0816_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123338_0817_D.DNG"
+  ],
+  "exp": [
+   0.015224913494809691,
+   0.009515570934256055,
+   0.025374855824682813,
+   0.006343713956170703,
+   0.041522491349480974
+  ],
+  "bias": [
+   "7/10",
+   "0",
+   "13/10",
+   "-7/10",
+   "2"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "er-dron-0819",
+  "files": [
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123436_0819_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123436_0820_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123436_0821_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123436_0822_D.DNG",
+   "Evžena Rošického – byt 2+kk/dron/DJI_20261210123436_0823_D.DNG"
+  ],
+  "exp": [
+   0.011534025374855825,
+   0.00865051903114187,
+   0.01730103806228374,
+   0.004325259515570935,
+   0.03229527104959631
+  ],
+  "bias": [
+   "7/10",
+   "0",
+   "13/10",
+   "-7/10",
+   "2"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "er-6412",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016412.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016413.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016414.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016415.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016416.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016417.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016418.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6419",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016419.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016420.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016421.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016422.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016423.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016424.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016425.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6426",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016426.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016427.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016428.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016429.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016430.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016431.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016432.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6433",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016433.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016434.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016435.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016436.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016437.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016438.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016439.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6440",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016440.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016441.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016442.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016443.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016444.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016445.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016446.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6447",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016447.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016448.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016449.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016450.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016451.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016452.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016453.RW2"
+  ],
+  "exp": [
+   0.001953125,
+   0.0010416666666666667,
+   0.00390625,
+   0.0005208333333333333,
+   0.0078125,
+   0.00026041666666666666,
+   0.015625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6454",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016454.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016455.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016456.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016457.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016458.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016459.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016460.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6461",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016461.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016462.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016463.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016464.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016465.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016466.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016467.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6468",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016468.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016469.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016470.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016471.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016472.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016473.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016474.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6475",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016475.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016476.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016477.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016478.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016479.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016480.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016481.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6482",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016482.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016483.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016484.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016485.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016486.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016487.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016488.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6489",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016489.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016490.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016491.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016492.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016493.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016494.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016495.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6496",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016496.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016497.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016498.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016499.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016500.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016501.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016502.RW2"
+  ],
+  "exp": [
+   0.00625,
+   0.003125,
+   0.012019230769230772,
+   0.0015625,
+   0.025,
+   0.00078125,
+   0.05
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6503",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2016503.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016504.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016505.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016506.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016507.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2016508.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026509.RW2"
+  ],
+  "exp": [
+   0.03125,
+   0.015625,
+   0.0625,
+   0.0078125,
+   0.125,
+   0.00390625,
+   0.234375
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6510",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026510.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026511.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026512.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026513.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026514.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026515.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026516.RW2"
+  ],
+  "exp": [
+   0.00390625,
+   0.001953125,
+   0.0078125,
+   0.0010416666666666667,
+   0.015625,
+   0.0005208333333333333,
+   0.03125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Rotated 90 CW",
+  "drone": false
+ },
+ {
+  "id": "er-6517",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026517.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026518.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026519.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026520.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026521.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026522.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026523.RW2"
+  ],
+  "exp": [
+   0.00390625,
+   0.001953125,
+   0.0078125,
+   0.0010416666666666667,
+   0.015625,
+   0.0005208333333333333,
+   0.03125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Rotated 90 CW",
+  "drone": false
+ },
+ {
+  "id": "er-6524",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026524.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026525.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026526.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026527.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026528.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026529.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026530.RW2"
+  ],
+  "exp": [
+   0.00390625,
+   0.001953125,
+   0.0078125,
+   0.0010416666666666667,
+   0.015625,
+   0.0005208333333333333,
+   0.03125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6531",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026531.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026532.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026533.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026534.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026535.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026536.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026537.RW2"
+  ],
+  "exp": [
+   0.003125,
+   0.0015625,
+   0.00625,
+   0.00078125,
+   0.012019230769230772,
+   0.000390625,
+   0.025
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6538",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026538.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026539.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026540.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026541.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026542.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026543.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026544.RW2"
+  ],
+  "exp": [
+   0.003125,
+   0.0015625,
+   0.00625,
+   0.00078125,
+   0.012019230769230772,
+   0.000390625,
+   0.025
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6545",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026545.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026546.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026547.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026548.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026549.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026550.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026551.RW2"
+  ],
+  "exp": [
+   0.002604166666666666,
+   0.001201923076923077,
+   0.0048828125,
+   0.000625,
+   0.009765625,
+   0.0003125,
+   0.0203125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6552",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026552.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026553.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026554.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026555.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026556.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026557.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026558.RW2"
+  ],
+  "exp": [
+   2.44140625e-05,
+   1.201923076923077e-05,
+   4.8828125e-05,
+   6.25e-06,
+   9.765625e-05,
+   3.125e-06,
+   0.0001953125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6559",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026559.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026560.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026561.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026562.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026563.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026564.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026565.RW2"
+  ],
+  "exp": [
+   2.44140625e-05,
+   1.201923076923077e-05,
+   4.8828125e-05,
+   6.25e-06,
+   9.765625e-05,
+   3.125e-06,
+   0.0001953125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6630",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026630.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026631.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026632.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026633.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026634.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026635.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026636.RW2"
+  ],
+  "exp": [
+   4.8828125e-05,
+   2.44140625e-05,
+   9.765625e-05,
+   1.201923076923077e-05,
+   0.0001953125,
+   6.25e-06,
+   0.000390625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "er-6637",
+  "files": [
+   "Evžena Rošického – byt 2+kk/foťák/P2026637.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026638.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026639.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026640.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026641.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026642.RW2",
+   "Evžena Rošického – byt 2+kk/foťák/P2026643.RW2"
+  ],
+  "exp": [
+   4.8828125e-05,
+   2.44140625e-05,
+   9.765625e-05,
+   1.201923076923077e-05,
+   0.0001953125,
+   6.25e-06,
+   0.000390625
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 14,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-dron-0719",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093623_0719_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093623_0720_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093623_0721_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093623_0722_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093624_0723_D.DNG"
+  ],
+  "exp": [
+   0.03690888119953864,
+   0.02306805074971165,
+   0.05997693194925029,
+   0.01384083044982699,
+   0.09457900807381776
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0724",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093628_0724_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093628_0725_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093628_0726_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093628_0727_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093628_0728_D.DNG"
+  ],
+  "exp": [
+   0.03690888119953864,
+   0.02306805074971165,
+   0.05997693194925029,
+   0.01384083044982699,
+   0.09457900807381776
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0730",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093744_0730_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093744_0731_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093744_0732_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093744_0733_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093744_0734_D.DNG"
+  ],
+  "exp": [
+   0.0392156862745098,
+   0.025374855824682813,
+   0.06228373702422146,
+   0.01384083044982699,
+   0.09919261822376009
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0736",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093930_0736_D.DNG"
+  ],
+  "exp": [
+   0.03229527104959631
+  ],
+  "bias": [
+   "1"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0737",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093938_0737_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093938_0738_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093938_0739_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093939_0740_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093939_0741_D.DNG"
+  ],
+  "exp": [
+   0.03229527104959631,
+   0.02306805074971165,
+   0.05074971164936563,
+   0.01384083044982699,
+   0.08304498269896195
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0742",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210093944_0742_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093944_0743_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093944_0744_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093944_0745_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210093944_0746_D.DNG"
+  ],
+  "exp": [
+   0.03229527104959631,
+   0.02306805074971165,
+   0.0530565167243368,
+   0.01384083044982699,
+   0.08304498269896195
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0748",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094052_0748_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094052_0749_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094052_0750_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094052_0751_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094052_0752_D.DNG"
+  ],
+  "exp": [
+   0.03460207612456748,
+   0.02306805074971165,
+   0.0530565167243368,
+   0.01384083044982699,
+   0.08535178777393311
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0754",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094128_0754_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094129_0755_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094129_0756_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094129_0757_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094129_0758_D.DNG"
+  ],
+  "exp": [
+   0.03229527104959631,
+   0.02306805074971165,
+   0.0530565167243368,
+   0.01384083044982699,
+   0.08304498269896195
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0760",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094211_0760_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094212_0761_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094212_0762_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094212_0763_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094212_0764_D.DNG"
+  ],
+  "exp": [
+   0.03460207612456748,
+   0.02306805074971165,
+   0.05536332179930796,
+   0.01384083044982699,
+   0.08996539792387544
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0767",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094332_0767_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094332_0768_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094332_0769_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094332_0770_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094332_0771_D.DNG"
+  ],
+  "exp": [
+   0.029988465974625143,
+   0.01730103806228374,
+   0.04844290657439447,
+   0.011534025374855825,
+   0.0784313725490196
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0773",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094428_0773_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094428_0774_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094428_0775_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094428_0776_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094428_0777_D.DNG"
+  ],
+  "exp": [
+   0.03229527104959631,
+   0.02306805074971165,
+   0.05074971164936563,
+   0.01384083044982699,
+   0.08073817762399077
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0779",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094525_0779_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094525_0780_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094525_0781_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094525_0782_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094525_0783_D.DNG"
+  ],
+  "exp": [
+   0.02768166089965398,
+   0.01730103806228374,
+   0.0461361014994233,
+   0.011534025374855825,
+   0.07151095732410612
+  ],
+  "bias": [
+   "3/10",
+   "-3/10",
+   "1",
+   "-1",
+   "17/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0784",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094535_0784_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094535_0785_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094535_0786_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094535_0787_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094536_0788_D.DNG"
+  ],
+  "exp": [
+   0.02768166089965398,
+   0.01730103806228374,
+   0.0461361014994233,
+   0.011534025374855825,
+   0.07151095732410612
+  ],
+  "bias": [
+   "3/10",
+   "-3/10",
+   "1",
+   "-1",
+   "17/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-dron-0790",
+  "files": [
+   "Vřesina – stavební pozemek/dron/DJI_20261210094648_0790_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094648_0791_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094648_0792_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094648_0793_D.DNG",
+   "Vřesina – stavební pozemek/dron/DJI_20261210094649_0794_D.DNG"
+  ],
+  "exp": [
+   0.02768166089965398,
+   0.01730103806228374,
+   0.0461361014994233,
+   0.011534025374855825,
+   0.07151095732410612
+  ],
+  "bias": [
+   "1",
+   "3/10",
+   "17/10",
+   "-3/10",
+   "23/10"
+  ],
+  "model": "FC8482",
+  "fl": 6.72,
+  "ori": "Horizontal (normal)",
+  "drone": true
+ },
+ {
+  "id": "vr-6291",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016291.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016292.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016293.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016294.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016295.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016296.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016297.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6298",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016298.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016299.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016300.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016301.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016302.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016303.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016304.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6306",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016306.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016307.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016308.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016309.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016310.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016311.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016312.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6313",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016313.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016314.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016315.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016316.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016317.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016318.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016319.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6320",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016320.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016321.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016322.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016323.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016324.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016325.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016326.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6329",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016329.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016330.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016331.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016332.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016333.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016334.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016335.RW2"
+  ],
+  "exp": [
+   0.00015625,
+   7.8125e-05,
+   0.0003125,
+   3.90625e-05,
+   0.000625,
+   1.953125e-05,
+   0.001201923076923077
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6336",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016336.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016337.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016338.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016339.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016340.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016341.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016342.RW2"
+  ],
+  "exp": [
+   0.00015625,
+   7.8125e-05,
+   0.0003125,
+   3.90625e-05,
+   0.000625,
+   1.953125e-05,
+   0.001201923076923077
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6343",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016343.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016344.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016345.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016346.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016347.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016348.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016349.RW2"
+  ],
+  "exp": [
+   0.00015625,
+   7.8125e-05,
+   0.0003125,
+   3.90625e-05,
+   0.000625,
+   1.953125e-05,
+   0.001201923076923077
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6350",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016350.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016351.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016352.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016353.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016354.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016355.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016356.RW2"
+  ],
+  "exp": [
+   0.00015625,
+   7.8125e-05,
+   0.0003125,
+   3.90625e-05,
+   0.000625,
+   1.953125e-05,
+   0.001201923076923077
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6359",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016359.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016360.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016361.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016362.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016363.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016364.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016365.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6366",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016366.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016367.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016368.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016369.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016370.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016371.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016372.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6373",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016373.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016374.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016375.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016376.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016377.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016378.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016379.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6395",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016395.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016396.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016397.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016398.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016399.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016400.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016401.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ },
+ {
+  "id": "vr-6404",
+  "files": [
+   "Vřesina – stavební pozemek/foťák/P2016404.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016405.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016406.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016407.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016408.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016409.RW2",
+   "Vřesina – stavební pozemek/foťák/P2016410.RW2"
+  ],
+  "exp": [
+   9.765625e-05,
+   4.8828125e-05,
+   0.0001953125,
+   2.44140625e-05,
+   0.000390625,
+   1.201923076923077e-05,
+   0.00078125
+  ],
+  "bias": [
+   "0",
+   "-1",
+   "1",
+   "-2",
+   "2",
+   "-3",
+   "3"
+  ],
+  "model": "DC-S5",
+  "fl": 15,
+  "ori": "Horizontal (normal)",
+  "drone": false
+ }
+]

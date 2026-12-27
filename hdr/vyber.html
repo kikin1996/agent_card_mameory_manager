@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Výběr fotek pro editaci</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 -apple-system,system-ui,sans-serif;background:#161616;color:#ddd;display:flex;height:100vh;overflow:hidden}
+#hl{flex:1;overflow:auto;padding:10px 14px 40px}
+h2{font-size:15px;margin:18px 0 8px;color:#fff;display:flex;gap:10px;align-items:baseline}h2 small{color:#999;font-weight:normal;font-size:12px}
+h2 button{font-size:11px;padding:2px 8px}
+.mriz{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,230px),1fr));gap:8px}
+.f{position:relative;cursor:pointer;border-radius:6px;overflow:hidden;background:#000;outline:3px solid transparent;transition:outline-color .1s}
+.f img{width:100%;aspect-ratio:3/2;object-fit:contain;display:block;opacity:.88}.f:hover img{opacity:1}
+.f.on{outline-color:#3fbf5a}.f.on img{opacity:1}
+.f .n{position:absolute;left:0;right:0;bottom:0;padding:3px 6px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:12px;display:flex;justify-content:space-between}
+.f .ch{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;font-weight:bold}
+.f.on .ch{background:#3fbf5a;border-color:#3fbf5a}.f.on .ch::after{content:"✓"}
+.f .zv{position:absolute;top:6px;left:6px;padding:1px 7px;border-radius:4px;background:rgba(0,0,0,.6);font-size:12px;opacity:0}.f:hover .zv{opacity:1}
+#bok{width:320px;flex:none;border-left:1px solid #333;display:flex;flex-direction:column;padding:12px;gap:8px;background:#1b1b1b}
+#bok h3{margin:0;font-size:15px;color:#fff}#pocet{font-size:28px;color:#3fbf5a;font-weight:600}
+textarea{flex:1;width:100%;background:#111;color:#eee;border:1px solid #444;border-radius:6px;padding:8px;font:13px/1.5 ui-monospace,Menlo,monospace;resize:none}
+button{background:#2a2a2a;color:#ddd;border:1px solid #444;border-radius:5px;padding:6px 10px;cursor:pointer;font:inherit}button:hover{background:#333}
+#kop{background:#2f7d3e;border-color:#2f7d3e;color:#fff;font-weight:600;padding:9px}#kop:hover{background:#38934a}
+.r{display:flex;gap:6px;flex-wrap:wrap;align-items:center}label{font-size:12px;color:#bbb;display:flex;gap:4px;align-items:center}
+#lista{display:flex;gap:10px;align-items:center;padding:4px 0 8px;border-bottom:1px solid #2a2a2a;position:sticky;top:-10px;background:#161616;z-index:2;flex-wrap:wrap}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:9;flex-direction:column;gap:8px}
+#lb img{max-width:96vw;max-height:88vh;outline:4px solid transparent}#lb.on img{outline-color:#3fbf5a}#lbt{color:#ccc}
+#ok{color:#7fd17f;font-size:12px;min-height:16px}.tip{font-size:12px;color:#888}
+</style></head><body>
+<div id="hl">
+ <div id="lista"><b style="color:#fff">Výběr fotek pro editaci</b><span class="tip">klik = vybrat · dvojklik nebo lupa = zvětšit · v zvětšení: mezerník vybere, šipky listují, Esc zavře</span>
+  <label style="margin-left:auto">velikost <input type="range" id="vel" min="150" max="480" value="230"></label>
+  <label><input type="checkbox" id="jenvyb"> jen vybrané</label></div>
+ <div id="sekce"></div>
+</div>
+<div id="bok">
+ <h3>Vybrané fotky</h3><div><span id="pocet">0</span> <span class="tip" id="zcelk"></span></div>
+ <div class="r"><label><input type="checkbox" id="opt-sk" checked> rozdělit podle bytů</label><label><input type="checkbox" id="opt-ext"> s příponou .RW2</label></div>
+ <textarea id="txt" readonly></textarea>
+ <button id="kop">Kopírovat seznam</button><div id="ok"></div>
+ <div class="r"><button id="nic">Zrušit výběr</button></div>
+ <div class="tip">Názvy jsou podle prostřední expozice (0 EV) každé HDR série, stejně jako je firma pojmenovává u hotových fotek. Výběr se ukládá průběžně.</div>
+</div>
+<div id="lb"><img id="lbi"><div id="lbt"></div></div>
+<script>
+let F=[],V=new Set(),cur=-1;const $=i=>document.getElementById(i);
+fetch("/api").then(r=>r.json()).then(d=>{F=d.fotky;V=new Set(d.vybrane);kresli();text()});
+function kresli(){const S=$("sekce");S.innerHTML="";const jen=$("jenvyb").checked;let sk=null,m=null;
+ F.forEach((f,i)=>{if(jen&&!V.has(f.id))return;
+  if(f.sk!=sk){sk=f.sk;const h=document.createElement("h2"),n=F.filter(x=>x.sk==sk).length;h.innerHTML=`${sk} <small>${n} sérií</small> <button>vybrat vše</button><button>zrušit</button>`;
+   const s=sk;h.querySelectorAll("button")[0].onclick=()=>{F.filter(x=>x.sk==s).forEach(x=>V.add(x.id));zmena()};h.querySelectorAll("button")[1].onclick=()=>{F.filter(x=>x.sk==s).forEach(x=>V.delete(x.id));zmena()};
+   S.appendChild(h);m=document.createElement("div");m.className="mriz";S.appendChild(m)}
+  const e=document.createElement("div");e.className="f"+(V.has(f.id)?" on":"");e.dataset.i=i;
+  e.innerHTML=`<img loading="lazy" src="/img/${f.id}.jpg"><div class="ch"></div><div class="zv">🔍</div><div class="n"><span>${f.nazev}</span><span style="color:#aaa">${f.cas}${f.dron?" · dron":""}</span></div>`;
+  e.onclick=ev=>{if(ev.target.classList.contains("zv"))return otevri(i);prepni(f.id)};e.ondblclick=()=>otevri(i);m.appendChild(e)})}
+function prepni(id){V.has(id)?V.delete(id):V.add(id);zmena()}
+function zmena(){document.querySelectorAll(".f").forEach(e=>e.classList.toggle("on",V.has(F[e.dataset.i].id)));if(cur>=0)$("lb").classList.toggle("on",V.has(F[cur].id));text();
+ if($("jenvyb").checked&&cur<0)kresli();
+ fetch("/api/uloz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({vybrane:[...V]})})}
+function text(){const ext=$("opt-ext").checked?".RW2":"",vs=F.filter(f=>V.has(f.id)),nm=f=>f.nazev+(f.dron&&ext?".DNG":ext);let t="";
+ if($("opt-sk").checked){let sk=null;vs.forEach(f=>{if(f.sk!=sk){t+=(t?"\n":"")+f.sk+"\n";sk=f.sk}t+=nm(f)+"\n"})}else t=vs.map(nm).join("\n");
+ $("txt").value=t.trim();$("pocet").textContent=vs.length;$("zcelk").textContent=`z ${F.length}`}
+$("kop").onclick=async()=>{try{await navigator.clipboard.writeText($("txt").value)}catch(e){$("txt").select();document.execCommand("copy")}$("ok").textContent="Zkopírováno ✓ – vlož to do zprávy pro firmu.";setTimeout(()=>$("ok").textContent="",3000)};
+$("nic").onclick=()=>{if(V.size&&confirm("Zrušit celý výběr?")){V.clear();zmena()}};
+["opt-sk","opt-ext"].forEach(i=>$(i).onchange=text);$("jenvyb").onchange=kresli;
+$("vel").oninput=()=>document.documentElement.style.setProperty("--w",$("vel").value+"px");
+function otevri(i){cur=i;const f=F[i];$("lbi").src=`/img/${f.id}.jpg`;$("lbt").textContent=`${f.nazev} · ${f.sk} · ${f.cas}   (${i+1}/${F.length})  – mezerník = vybrat`;$("lb").style.display="flex";$("lb").classList.toggle("on",V.has(f.id))}
+$("lb").onclick=()=>{$("lb").style.display="none";cur=-1;if($("jenvyb").checked)kresli()};
+window.onkeydown=e=>{if(cur<0)return;if(e.key=="Escape")$("lb").onclick();else if(e.code=="Space"){e.preventDefault();prepni(F[cur].id)}else if(e.key=="ArrowRight")otevri(Math.min(F.length-1,cur+1));else if(e.key=="ArrowLeft")otevri(Math.max(0,cur-1))};
+</script></body></html>

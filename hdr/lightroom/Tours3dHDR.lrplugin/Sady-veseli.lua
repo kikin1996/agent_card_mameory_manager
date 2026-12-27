@@ -1,0 +1,4 @@
+-- Veselí balkon: jedna serie (Brno zaloha v Sady-brno.lua)
+return {
+	{ id = "veseli-balkon", soubory = { "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015665.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015666.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015667.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015668.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015669.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015670.RW2", "/Users/kristiankaras/Desktop/2026-Plocha/12/Fornusek Veselí nad Moravou byt/fotky-raw/P2015671.RW2", } },
+}

@@ -1,0 +1,543 @@
+[
+ {
+  "id": "byt1-33",
+  "soubor": "P1034817.jpg",
+  "body": 1555,
+  "zarovnano": true,
+  "moje": {
+   "median": 76.7,
+   "p10": 15.8,
+   "p90": 81.2,
+   "p99": 82.7,
+   "sytost": 2.5,
+   "sytost95": 15.4,
+   "prepal": 0.0,
+   "bila_L": 79.4,
+   "bila_a": 0.0,
+   "bila_b": 0.5
+  },
+  "firma": {
+   "median": 77.5,
+   "p10": 14.9,
+   "p90": 81.6,
+   "p99": 87.0,
+   "sytost": 3.6,
+   "sytost95": 17.5,
+   "prepal": 0.0,
+   "bila_L": 80.2,
+   "bila_a": 0.0,
+   "bila_b": 1.1
+  },
+  "rozdil": [
+   "sytost nižší o 31 %"
+  ]
+ },
+ {
+  "id": "byt1-34",
+  "soubor": "P1034824.jpg",
+  "body": 1719,
+  "zarovnano": true,
+  "moje": {
+   "median": 74.7,
+   "p10": 5.1,
+   "p90": 81.2,
+   "p99": 83.0,
+   "sytost": 3.9,
+   "sytost95": 24.0,
+   "prepal": 0.0,
+   "bila_L": 79.4,
+   "bila_a": 0.0,
+   "bila_b": 0.5
+  },
+  "firma": {
+   "median": 72.5,
+   "p10": 5.5,
+   "p90": 81.2,
+   "p99": 86.6,
+   "sytost": 4.3,
+   "sytost95": 18.2,
+   "prepal": 0.1,
+   "bila_L": 80.2,
+   "bila_a": 0.0,
+   "bila_b": 1.1
+  },
+  "rozdil": [
+   "skoro stejné"
+  ]
+ },
+ {
+  "id": "byt1-02",
+  "soubor": "P2004869.jpg",
+  "body": 1417,
+  "zarovnano": true,
+  "moje": {
+   "median": 74.7,
+   "p10": 41.1,
+   "p90": 81.9,
+   "p99": 88.4,
+   "sytost": 11.2,
+   "sytost95": 41.6,
+   "prepal": 0.0,
+   "bila_L": 78.7,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 79.5,
+   "p10": 53.7,
+   "p90": 82.7,
+   "p99": 92.7,
+   "sytost": 10.4,
+   "sytost95": 33.9,
+   "prepal": 0.1,
+   "bila_L": 80.9,
+   "bila_a": 0.0,
+   "bila_b": 1.1
+  },
+  "rozdil": [
+   "střední jas nižší o 5",
+   "stíny tmavší o 13"
+  ]
+ },
+ {
+  "id": "byt1-05",
+  "soubor": "P2004890.jpg",
+  "body": 1355,
+  "zarovnano": true,
+  "moje": {
+   "median": 76.5,
+   "p10": 48.6,
+   "p90": 83.0,
+   "p99": 88.8,
+   "sytost": 3.3,
+   "sytost95": 19.1,
+   "prepal": 0.0,
+   "bila_L": 78.7,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 78.0,
+   "p10": 46.9,
+   "p90": 81.7,
+   "p99": 92.0,
+   "sytost": 6.1,
+   "sytost95": 21.5,
+   "prepal": 0.2,
+   "bila_L": 80.0,
+   "bila_a": 0.0,
+   "bila_b": 2.0
+  },
+  "rozdil": [
+   "bílá studenější (+0.0 vs +2.0)",
+   "sytost nižší o 46 %"
+  ]
+ },
+ {
+  "id": "byt1-09",
+  "soubor": "P2004914.jpg",
+  "body": 3567,
+  "zarovnano": true,
+  "moje": {
+   "median": 61.6,
+   "p10": 40.0,
+   "p90": 78.8,
+   "p99": 90.0,
+   "sytost": 10.7,
+   "sytost95": 27.7,
+   "prepal": 0.0,
+   "bila_L": 71.5,
+   "bila_a": 0.7,
+   "bila_b": 0.9,
+   "nebe_L": 65.3,
+   "nebe_b": -28.1
+  },
+  "firma": {
+   "median": 64.6,
+   "p10": 47.1,
+   "p90": 80.1,
+   "p99": 95.7,
+   "sytost": 18.5,
+   "sytost95": 30.1,
+   "prepal": 0.4,
+   "bila_L": 87.4,
+   "bila_a": 0.4,
+   "bila_b": 0.0,
+   "nebe_L": 80.4,
+   "nebe_b": -26.9
+  },
+  "rozdil": [
+   "stíny tmavší o 7",
+   "bílé stěny tmavší o 16",
+   "sytost nižší o 42 %"
+  ]
+ },
+ {
+  "id": "byt1-12",
+  "soubor": "P2004937.jpg",
+  "body": 1593,
+  "zarovnano": true,
+  "moje": {
+   "median": 77.2,
+   "p10": 44.6,
+   "p90": 83.3,
+   "p99": 85.5,
+   "sytost": 2.4,
+   "sytost95": 11.2,
+   "prepal": 0.0,
+   "bila_L": 78.7,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 77.2,
+   "p10": 43.2,
+   "p90": 82.4,
+   "p99": 94.0,
+   "sytost": 5.7,
+   "sytost95": 17.2,
+   "prepal": 0.4,
+   "bila_L": 79.0,
+   "bila_a": 0.6,
+   "bila_b": 2.9
+  },
+  "rozdil": [
+   "bílá studenější (+0.0 vs +2.9)",
+   "sytost nižší o 58 %"
+  ]
+ },
+ {
+  "id": "byt1-15",
+  "soubor": "P2004965.jpg",
+  "body": 1224,
+  "zarovnano": true,
+  "moje": {
+   "median": 78.7,
+   "p10": 61.4,
+   "p90": 84.8,
+   "p99": 88.7,
+   "sytost": 2.9,
+   "sytost95": 15.9,
+   "prepal": 0.0,
+   "bila_L": 79.4,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 77.1,
+   "p10": 55.3,
+   "p90": 82.4,
+   "p99": 92.1,
+   "sytost": 7.7,
+   "sytost95": 25.1,
+   "prepal": 0.3,
+   "bila_L": 78.6,
+   "bila_a": 0.7,
+   "bila_b": 3.6
+  },
+  "rozdil": [
+   "stíny světlejší o 6",
+   "bílá studenější (+0.0 vs +3.6)",
+   "sytost nižší o 62 %"
+  ]
+ },
+ {
+  "id": "byt1-20",
+  "soubor": "P2005002.jpg",
+  "body": 1906,
+  "zarovnano": true,
+  "moje": {
+   "median": 74.3,
+   "p10": 38.5,
+   "p90": 81.6,
+   "p99": 84.7,
+   "sytost": 7.0,
+   "sytost95": 24.1,
+   "prepal": 0.2,
+   "bila_L": 79.1,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 79.9,
+   "p10": 51.6,
+   "p90": 85.8,
+   "p99": 91.2,
+   "sytost": 9.5,
+   "sytost95": 24.4,
+   "prepal": 0.2,
+   "bila_L": 82.5,
+   "bila_a": 0.0,
+   "bila_b": 2.1
+  },
+  "rozdil": [
+   "střední jas nižší o 6",
+   "světlé plochy tmavší o 4",
+   "stíny tmavší o 13",
+   "bílá studenější (+0.0 vs +2.1)",
+   "bílé stěny tmavší o 3",
+   "sytost nižší o 26 %"
+  ]
+ },
+ {
+  "id": "byt1-21",
+  "soubor": "P2005007.jpg",
+  "body": 1362,
+  "zarovnano": true,
+  "moje": {
+   "median": 76.5,
+   "p10": 44.5,
+   "p90": 82.3,
+   "p99": 83.7,
+   "sytost": 2.0,
+   "sytost95": 11.6,
+   "prepal": 0.0,
+   "bila_L": 78.7,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 79.9,
+   "p10": 52.9,
+   "p90": 82.8,
+   "p99": 86.2,
+   "sytost": 5.8,
+   "sytost95": 20.1,
+   "prepal": 0.1,
+   "bila_L": 80.6,
+   "bila_a": 0.3,
+   "bila_b": 2.4
+  },
+  "rozdil": [
+   "střední jas nižší o 3",
+   "stíny tmavší o 8",
+   "bílá studenější (+0.0 vs +2.4)",
+   "sytost nižší o 66 %"
+  ]
+ },
+ {
+  "id": "byt1-24",
+  "soubor": "P2005026.jpg",
+  "body": 2439,
+  "zarovnano": true,
+  "moje": {
+   "median": 70.8,
+   "p10": 44.5,
+   "p90": 85.8,
+   "p99": 91.5,
+   "sytost": 15.1,
+   "sytost95": 30.8,
+   "prepal": 0.0,
+   "bila_L": 82.9,
+   "bila_a": 0.3,
+   "bila_b": -1.0,
+   "nebe_L": 61.8,
+   "nebe_b": -30.0
+  },
+  "firma": {
+   "median": 56.2,
+   "p10": 32.6,
+   "p90": 78.2,
+   "p99": 94.2,
+   "sytost": 18.7,
+   "sytost95": 31.7,
+   "prepal": 0.2,
+   "bila_L": 75.2,
+   "bila_a": -0.3,
+   "bila_b": 6.1,
+   "nebe_L": 78.5,
+   "nebe_b": -31.9
+  },
+  "rozdil": [
+   "střední jas vyšší o 15",
+   "světlé plochy světlejší o 8",
+   "stíny světlejší o 12",
+   "bílá studenější (-1.0 vs +6.1)",
+   "bílé stěny světlejší o 8",
+   "sytost nižší o 19 %"
+  ]
+ },
+ {
+  "id": "byt1-26",
+  "soubor": "P2005044.jpg",
+  "body": 1603,
+  "zarovnano": true,
+  "moje": {
+   "median": 73.9,
+   "p10": 39.1,
+   "p90": 81.6,
+   "p99": 85.5,
+   "sytost": 8.3,
+   "sytost95": 39.2,
+   "prepal": 0.1,
+   "bila_L": 79.4,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 78.6,
+   "p10": 53.9,
+   "p90": 84.0,
+   "p99": 92.0,
+   "sytost": 10.4,
+   "sytost95": 35.6,
+   "prepal": 0.3,
+   "bila_L": 80.7,
+   "bila_a": 0.2,
+   "bila_b": 2.3
+  },
+  "rozdil": [
+   "střední jas nižší o 5",
+   "stíny tmavší o 15",
+   "bílá studenější (+0.0 vs +2.3)",
+   "sytost nižší o 20 %"
+  ]
+ },
+ {
+  "id": "byt1-29",
+  "soubor": "P2005065.jpg",
+  "body": 2561,
+  "zarovnano": true,
+  "moje": {
+   "median": 76.9,
+   "p10": 56.1,
+   "p90": 83.9,
+   "p99": 86.5,
+   "sytost": 4.4,
+   "sytost95": 10.4,
+   "prepal": 0.0,
+   "bila_L": 79.1,
+   "bila_a": -1.7,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 77.9,
+   "p10": 58.3,
+   "p90": 84.6,
+   "p99": 91.0,
+   "sytost": 4.4,
+   "sytost95": 10.9,
+   "prepal": 0.1,
+   "bila_L": 79.4,
+   "bila_a": -1.6,
+   "bila_b": 1.1
+  },
+  "rozdil": [
+   "skoro stejné"
+  ]
+ },
+ {
+  "id": "byt1-31",
+  "soubor": "P2005079.jpg",
+  "body": 1345,
+  "zarovnano": true,
+  "moje": {
+   "median": 73.2,
+   "p10": 22.0,
+   "p90": 82.0,
+   "p99": 84.8,
+   "sytost": 7.4,
+   "sytost95": 29.1,
+   "prepal": 0.0,
+   "bila_L": 78.6,
+   "bila_a": 0.0,
+   "bila_b": 1.1
+  },
+  "firma": {
+   "median": 79.4,
+   "p10": 36.6,
+   "p90": 88.0,
+   "p99": 95.7,
+   "sytost": 7.8,
+   "sytost95": 24.3,
+   "prepal": 0.2,
+   "bila_L": 80.9,
+   "bila_a": 0.0,
+   "bila_b": 1.2
+  },
+  "rozdil": [
+   "střední jas nižší o 6",
+   "světlé plochy tmavší o 6",
+   "stíny tmavší o 15"
+  ]
+ },
+ {
+  "id": "byt1-32",
+  "soubor": "P2005086.jpg",
+  "body": 1257,
+  "zarovnano": true,
+  "moje": {
+   "median": 74.0,
+   "p10": 14.1,
+   "p90": 81.6,
+   "p99": 84.4,
+   "sytost": 6.3,
+   "sytost95": 24.1,
+   "prepal": 0.0,
+   "bila_L": 78.3,
+   "bila_a": 0.0,
+   "bila_b": 0.0
+  },
+  "firma": {
+   "median": 77.5,
+   "p10": 30.5,
+   "p90": 82.3,
+   "p99": 89.1,
+   "sytost": 8.6,
+   "sytost95": 23.2,
+   "prepal": 0.2,
+   "bila_L": 80.3,
+   "bila_a": -0.0,
+   "bila_b": 1.7
+  },
+  "rozdil": [
+   "střední jas nižší o 4",
+   "stíny tmavší o 16",
+   "bílá studenější (+0.0 vs +1.7)",
+   "sytost nižší o 27 %"
+  ]
+ },
+ {
+  "id": "byt1-dron-01",
+  "soubor": "drone/DJI_20261203144305_0679_D.jpg",
+  "body": 3078,
+  "zarovnano": true,
+  "moje": {
+   "median": 73.8,
+   "p10": 42.3,
+   "p90": 86.7,
+   "p99": 89.7,
+   "sytost": 7.9,
+   "sytost95": 29.1,
+   "prepal": 0.0,
+   "bila_L": 83.2,
+   "bila_a": -0.3,
+   "bila_b": -0.4,
+   "nebe_L": 70.2,
+   "nebe_b": -25.7
+  },
+  "firma": {
+   "median": 64.4,
+   "p10": 25.6,
+   "p90": 82.7,
+   "p99": 87.0,
+   "sytost": 12.4,
+   "sytost95": 40.9,
+   "prepal": 0.1,
+   "bila_L": 75.8,
+   "bila_a": -0.9,
+   "bila_b": -2.6,
+   "nebe_L": 79.7,
+   "nebe_b": -30.9
+  },
+  "rozdil": [
+   "střední jas vyšší o 9",
+   "světlé plochy světlejší o 4",
+   "stíny světlejší o 17",
+   "bílá teplejší (-0.4 vs -2.6)",
+   "bílé stěny světlejší o 7",
+   "sytost nižší o 36 %",
+   "obloha méně modrá"
+  ]
+ }
+]

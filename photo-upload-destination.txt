@@ -1,0 +1,7 @@
+Cílová složka pro nahrávání fotek
+
+Google Drive: https://drive.google.com/drive/folders/13fOUZ1uTE-1JSNfAXEADifpnsjFVMuH7?usp=sharing
+
+Lokální streamovaná složka: /Users/kristiankaras/Library/CloudStorage/GoogleDrive-kristian.karas22@gmail.com/Můj disk/Tours-3d/Fotky a videa/2026
+
+2026-11-20: Ověřena webová cesta i existence lokální složky. Google Drive je nainstalován a přihlášen. Fotografie se ukládají do měsíc / nemovitost / fotky / fotky z dronu. Dokončení uploadu je nutné ověřit v Google Drive. Zápis skutečných fotografií dosud neproběhl.
